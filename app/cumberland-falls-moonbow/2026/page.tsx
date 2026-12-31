@@ -3,7 +3,7 @@ import Link from "next/link";
 import { OFFICIAL_WINDOWS_2026 } from "@/lib/schedule-2026";
 import { SOURCES } from "@/lib/config";
 
-export const metadata: Metadata = { title: "2026 Moonbow Dates", description: "Official 2026 Cumberland Falls moonbow dates and approximate times, with links to a computed live decision for each night.", alternates: { canonical: "/cumberland-falls-moonbow/2026" } };
+export const metadata: Metadata = { title: "2026 Moonbow Dates", description: "Find official 2026 Cumberland Falls moonbow dates and approximate times in Chris Izworski’s calendar. Check the viewing forecast for each night.", alternates: { canonical: "/cumberland-falls-moonbow/2026" } };
 
 export default function Calendar2026() {
   return <main className="content-page shell" id="main"><p className="content-page__eyebrow">Kentucky State Parks schedule</p><h1>2026 moonbow dates</h1><p className="lede">Sixty-five approximate viewing windows, organized by evening of arrival. Pick a date to add local skyline geometry, clouds, Cumberland River flow and forecast confidence.</p>

@@ -11,8 +11,8 @@ import "./visual-refresh.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Cumberland Falls Moonbow Tonight | Live Decision", template: "%s | Cumberland Falls Moonbow" },
-  description: "A live, five-minute decision engine for Cumberland Falls moonbow viewing: score, best time, arrival, clouds, river flow, confidence and viewing location.",
+  title: { default: "Cumberland Falls Moonbow Tonight | Chris Izworski", template: "%s | Cumberland Falls Moonbow | Chris Izworski" },
+  description: "Check tonight’s Cumberland Falls moonbow forecast with Chris Izworski. Compare viewing times, clouds, river flow and where to stand at the falls.",
   applicationName: "Cumberland Falls Moonbow Window",
   alternates: { canonical: "/cumberland-falls-moonbow" },
   openGraph: { type: "website", siteName: "Cumberland Falls Moonbow Window", title: "Should you go see the Cumberland Falls moonbow tonight?", description: "A live decision, best viewing window and confidence—built from Moon geometry, NWS clouds, NOAA satellite and USGS river flow.", images: [{ url: "/images/cumberland-falls-moonbow.jpg", width: 1200, height: 444, alt: "Moonbow at Cumberland Falls" }] },

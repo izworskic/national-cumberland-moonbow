@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { MODEL_CONFIG, SOURCES } from "@/lib/config";
 
-export const metadata: Metadata = { title: "Moonbow Model Methodology", description: "Transparent methodology for Cumberland Falls Moonbow Live: physical gates, opportunity score, multi-model weather, river mist, confidence and calibration policy.", robots: { index: true, follow: true }, alternates: { canonical: "/cumberland-falls-moonbow/methodology" } };
+export const metadata: Metadata = { title: "Moonbow Model Methodology", description: "See how Chris Izworski uses Moon geometry, weather models, river mist and forecast confidence to estimate moonbow viewing conditions at Cumberland Falls.", robots: { index: true, follow: true }, alternates: { canonical: "/cumberland-falls-moonbow/methodology" } };
 
 export default function Methodology() { return <main className="content-page shell" id="main"><p className="content-page__eyebrow">{MODEL_CONFIG.id} · version {MODEL_CONFIG.version}</p><h1>How the moonbow decision works</h1><p className="lede">The tool starts with physics, then asks how much useful moonlight and mist are likely to exist during the geometrically valid window. The public Moonbow opportunity score measures the physical viewing opportunity on a 0–100 scale. It is not an empirically calibrated sighting probability.</p>
   <h2>Hard gates first</h2><p>A five-minute interval is not viable if the Moon is below the effective skyline, above 42°, the Sun is above −12°, lunar illumination is below the validated planning envelope, the primary 40–42° bow geometry misses the modeled mist field, astronomy is invalid, direct moonlight is effectively blocked, or a dangerous NWS alert applies. Weather and river flow cannot compensate for impossible optics.</p>

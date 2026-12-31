@@ -5,7 +5,7 @@ import { parseTargetDate } from "@/lib/time";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 30;
-export const metadata: Metadata = { title: "System Diagnostics", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "System Diagnostics", description: "Check data sources and system status for the Cumberland Falls moonbow forecast by Chris Izworski.", robots: { index: false, follow: false } };
 
 export default async function Diagnostics() {
   const result = await getLiveDecision(parseTargetDate(null), "local", new Date(), true);

@@ -6,7 +6,7 @@ import { astronomyAt } from "@/lib/astronomy";
 import { OFFICIAL_WINDOWS_2026 } from "@/lib/schedule-2026";
 import { TIMEZONE } from "@/lib/config";
 
-export const metadata: Metadata = { title: "September 2026 Moonbow Times", description: "September 2026 Cumberland Falls moonbow dates with computed Moon altitude, azimuth and effective skyline at each official start time.", alternates: { canonical: "/cumberland-falls-moonbow/september-2026" } };
+export const metadata: Metadata = { title: "September 2026 Moonbow Times", description: "Check September 2026 moonbow times at Cumberland Falls with Chris Izworski’s guide to Moon altitude, direction and the skyline at each official start time.", alternates: { canonical: "/cumberland-falls-moonbow/september-2026" } };
 
 function localStart(date: string, clock: string) { const next = Number(clock.slice(0, 2)) < 5; const day = next ? format(addDays(parseISO(date), 1), "yyyy-MM-dd") : date; return fromZonedTime(`${day}T${clock}:00`, TIMEZONE); }
 
