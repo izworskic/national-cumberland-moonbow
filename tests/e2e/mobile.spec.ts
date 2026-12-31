@@ -7,6 +7,14 @@ test("14. mobile first viewport contains the complete decision without horizonta
   await page.goto(PLANNING_URL, { waitUntil: "domcontentloaded", timeout: 60_000 });
   await expect(page.locator(".decision-state")).toBeVisible();
   await expect(page.getByText("Moonbow opportunity score", { exact: true })).toBeVisible();
+  const score = page.locator(".decision-card .score-block");
+  await expect(score.locator("small")).toHaveText("/100");
+  await expect(score.locator("p")).toContainText("not a sighting probability");
+  await expect(score).not.toContainText("%");
+  await expect(page).toHaveTitle(/Cumberland Falls Moonbow Tonight \| Chris Izworski$/);
+  const description = page.locator('head meta[name="description"]');
+  await expect(description).toHaveCount(1);
+  await expect(description).toHaveAttribute("content", /Chris Izworski/);
   await expect(page.getByText("Best window", { exact: true })).toBeVisible();
   await expect(page.getByText("Arrive by", { exact: true })).toBeVisible();
   await expect(page.getByText("Forecast confidence", { exact: true }).first()).toBeVisible();
