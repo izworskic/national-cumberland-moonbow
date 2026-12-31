@@ -75,7 +75,12 @@ const chanceIntegrity =
   typesSource.includes('chanceLabel: "Estimated Moonbow Chance"') &&
   v2Tests.includes("estimatedMoonbowChance") &&
   v2Tests.includes("CLIMATOLOGY / PLANNING") &&
-  mobileTests.includes('getByText("Estimated Moonbow Chance", { exact: true })');
+  // The public card displays an opportunity score. Guard the distinction
+  // from probability while retaining the internal evidence checks above.
+  mobileTests.includes('getByText("Moonbow opportunity score", { exact: true })') &&
+  mobileTests.includes('toHaveText("/100")') &&
+  mobileTests.includes('toContainText("not a sighting probability")') &&
+  mobileTests.includes('not.toContainText("%")');
 const fourModels = ["ncep_hrrr_conus", "ncep_nbm_conus", "ecmwf_ifs", "ncep_gfs_seamless"].every((model) => openMeteoSource.includes(model));
 const structuredFailure = apiSource.includes("MOONBOW_ENGINE_UNAVAILABLE") && apiSource.includes("NextResponse.json");
 const visualPass = geometrySource.includes('type="range"') && geometrySource.includes("40–42°") && dashboardSource.includes("Tonight timeline");
